@@ -1,0 +1,14 @@
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/THESIS.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/THESIS.AssemblyInfoInputs.cache
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/THESIS.AssemblyInfo.cs
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/THESIS.csproj.CoreCompileInputs.cache
+/Users/kaptain_clutch/Documents/THESIS/bin/Debug/net10.0/THESIS
+/Users/kaptain_clutch/Documents/THESIS/bin/Debug/net10.0/THESIS.deps.json
+/Users/kaptain_clutch/Documents/THESIS/bin/Debug/net10.0/THESIS.runtimeconfig.json
+/Users/kaptain_clutch/Documents/THESIS/bin/Debug/net10.0/THESIS.dll
+/Users/kaptain_clutch/Documents/THESIS/bin/Debug/net10.0/THESIS.pdb
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/THESIS.dll
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/refint/THESIS.dll
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/THESIS.pdb
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/THESIS.genruntimeconfig.cache
+/Users/kaptain_clutch/Documents/THESIS/obj/Debug/net10.0/ref/THESIS.dll
